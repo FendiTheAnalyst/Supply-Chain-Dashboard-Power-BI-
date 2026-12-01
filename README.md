@@ -2,7 +2,7 @@
 
 A one-page Power BI dashboard built from a practice supply chain dataset. I wrote the business questions myself, chose the chart for each one, and wrote the DAX measures.
 
-![Dashboard](images/Dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Dataset
 
@@ -26,7 +26,7 @@ A one-page Power BI dashboard built from a practice supply chain dataset. I wrot
 
 ## DAX measures
 
-![DAX measures](images/Measures.png)
+![DAX measures](Measures.png)
 
 ```DAX
 Total Revenue = SUM(supply_chain_data[Revenue generated])
