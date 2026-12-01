@@ -78,6 +78,5 @@ CALCULATE(
 ```
 
 ## Author
-##Moka Victoria
+Moka Victoria
 
-Dataset by harshsingh2209 on Kaggle, released under CC0.
