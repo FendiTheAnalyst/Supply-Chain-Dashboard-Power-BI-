@@ -6,7 +6,7 @@ A one-page Power BI dashboard built from a practice supply chain dataset. I wrot
 
 ## Dataset
 
-- **Source:** "Kaggle
+- **Source:** Kaggle
 - **Licence:** CC0 (public domain)
 - **Size:** 100 rows, one row per SKU
 - **Columns used:** Product type, SKU, Price, Availability, Number of products sold, Revenue generated, Customer gender, Stock levels, Lead times, Order quantities
